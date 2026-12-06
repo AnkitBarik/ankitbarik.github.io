@@ -52,6 +52,10 @@ I was involved in adapting it to [Mercury](/research/unpublished/#external-field
 
 `planetMagFields` is a package that provides an easy interface to plot and analyze planetary magnetic field data. It provides very easy access to the Gauss coefficients of a planet's magnetic field obtained from inversion of planetary mission data, and an easy interface to plot, analyze and even produce files for 3D visualization of a planet's magnetic field.
 
+You can also explore the data without installing anything: the [3D web explorer](https://ankitbarik.github.io/planetMagFields/app/) lets you rotate each planet, trace field lines, animate secular variation and inspect the Lowes spectrum, right in your browser.
+
+[![planetMagFields 3D explorer](planetmagfields-app.jpg)](https://ankitbarik.github.io/planetMagFields/app/)
+
 To learn more, check out the documentation here: https://ankitbarik.github.io/planetMagFields/
 
 If you're using this package for your work, please cite the paper in Journal of Open Source Software (JOSS):
@@ -75,7 +79,7 @@ If you're using this package for your work, please cite the paper in Journal of 
    }
   ```
 
-**Links:** [Try the app](https://planetmagfields.streamlit.app) · [GitHub](https://github.com/AnkitBarik/planetMagFields) · [Read paper](https://doi.org/10.21105/joss.06677)
+**Links:** [Launch the 3D explorer](https://ankitbarik.github.io/planetMagFields/app/) · [GitHub](https://github.com/AnkitBarik/planetMagFields) · [Read paper](https://doi.org/10.21105/joss.06677)
 
 ## inermodz
 

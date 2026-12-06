@@ -33,11 +33,24 @@ sections:
     content:
       title: Featured
       text: |-
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start" style="width:min(64rem, calc(100vw - 3rem)); position:relative; left:50%; transform:translateX(-50%);">
+        <div>
+
         {{< youtube 7S_VqFJep_0 >}}
 
-        Our group's outreach video on the magnetic fields of the planets in our solar system, paired with **[planetMagFields](https://planetmagfields.streamlit.app)** — an interactive web app for exploring planetary magnetic field data, built on the open-source [planetMagFields](/research/software/#planetmagfields) Python package.
+        Our group's outreach video on the magnetic fields of the planets in our solar system, animated by scientific illustrator [Yi Zheng](https://www.yizhengillustration.com/). Feel free to use it for your own outreach!
 
-        {{< button url="https://planetmagfields.streamlit.app" text="Try the app" icon="rocket-launch" style="primary" size="md" new_tab="true" />}}
+        </div>
+        <div>
+
+        <a href="https://ankitbarik.github.io/planetMagFields/app/" target="_blank" rel="noopener"><img src="/img/planetmagfields-app.jpg" alt="planetMagFields 3D explorer showing Earth's magnetic field lines, a radial field map and the Lowes spectrum" loading="lazy" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:0.75rem;margin:1.5rem 0;"></a>
+
+        The **[planetMagFields 3D explorer](https://ankitbarik.github.io/planetMagFields/app/)**: spin any planet, trace its field lines, step through time and compare field models, all in your browser. Built on the open-source [planetMagFields](/research/software/#planetmagfields) Python package.
+
+        {{< button url="https://ankitbarik.github.io/planetMagFields/app/" text="Launch the 3D explorer" icon="rocket-launch" style="primary" size="md" new_tab="true" />}}
+
+        </div>
+        </div>
     design:
       columns: '1'
 
@@ -99,7 +112,7 @@ sections:
     id: outreach
     content:
       title: Outreach
-      count: 3
+      count: 4
       filters:
         folders:
           - outreach
@@ -108,7 +121,7 @@ sections:
         text: See all outreach
     design:
       view: article-grid
-      columns: 3
+      columns: 4
       show_date: false
       show_read_time: false
 
